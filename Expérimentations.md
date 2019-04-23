@@ -13,7 +13,7 @@ Un des premiers problèmes a été de trouver des images, plusieurs solutions ex
 ### Problème de la quantité d'images
 En effet il est impossible d'obtenir de bons résultats avec un jeu de données d'uniquement des dizaines d'images, il en faudrait au moins quelques milliers pour chacune des deux classes. Pour avoir une telle quantité d'images il faudrait passer des heures à prendre des captures d'écran de Google Street View, ce qui n'est absolument pas possible en terme de temps.
 
-La solution directe à ce problème
+La solution directe à ce problème est donc d'augmenter ce jeu d'images en utilisant des fonctions d'OpenCV. C'est à ce moment là que nous nous sommes rendu compte qu'OpenCV lui-seul pouvait nous permettre de classifier ces images.
 
 
 
